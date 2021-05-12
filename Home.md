@@ -1,1 +1,1 @@
-Welcome to the ELN_USYD_Honours wiki!
+This wiki contains an overview of Klementine's projects. 
