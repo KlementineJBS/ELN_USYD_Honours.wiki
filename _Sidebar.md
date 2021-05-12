@@ -1,5 +1,15 @@
 ## Bis-adamantane cyclam 
 
-[[KBS10-2]]
+[[Bis-propargyl cyclam synthesis]]
 
-[[KBS11-2]]
+[[Azidoadamantane synthesis]]
+
+[[Azidoadamantane and bis-proparygl cyclam click-coupling]]
+
+[[Bis-adamantane cyclam deprotection]]
+
+## Bis-ferrocene cyclam 
+
+[[Bis-propargyl cyclam synthesis]]
+
+[[Ferrocenylmethyl ester synthesis]]
