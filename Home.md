@@ -4,4 +4,4 @@ Each reaction has its own page, from which you can find an individual "issue" fo
 
 The sidebar is organised according to target molecules - to find the synthetic steps for a given molecule, click on its name. 
 
-To find a specific reaction, look in "Pages", which is sorted alphabetically. 
+To find a specific reaction, look in "Pages", which is sorted alphabetically and also has a search function.
