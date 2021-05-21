@@ -1,5 +1,11 @@
 ## Method 
 
+**TLC Conditions**
+
+40:60 EtOAc:hexane 
+
+vanillin or iodine
+
 ## Characterisation 
 
 ## Attempts 
