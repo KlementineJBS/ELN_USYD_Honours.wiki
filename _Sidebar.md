@@ -1,15 +1,11 @@
-## Bis-adamantane cyclam 
+## Cyclams 
 
-[[Bis-propargyl cyclam synthesis]]
+[[Bis-adamantane cylam]]
 
-[[Azidoadamantane synthesis]]
+[[Bis-ferrocene cyclam]]
 
-[[Azidoadamantane and bis-proparygl cyclam click-coupling]]
+## DOS Linear Amines 
 
-[[Bis-adamantane cyclam deprotection]]
+[[Acylation route]]
 
-## Bis-ferrocene cyclam 
-
-[[Bis-propargyl cyclam synthesis]]
-
-[[Ferrocenylmethyl ester synthesis]]
+[[Allylation route]]
