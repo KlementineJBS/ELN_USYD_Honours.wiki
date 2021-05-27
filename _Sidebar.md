@@ -4,7 +4,7 @@
 
 [[Bis-ferrocene cyclam]]
 
-[[Linear amines]]
+[[Linear polyamines]]
 
 ## DOS Linear Amines 
 
