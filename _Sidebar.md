@@ -1,10 +1,12 @@
-## Cyclams 
+## Adamantane and ferrocene pendant groups
 
 [[Bis-adamantane cylam]]
 
 [[Bis-ferrocene cyclam]]
 
-[[Linear polyamines]]
+[[Bis-adamantane linear polyamine]]
+
+[[Bis-ferrocene linear polyamine]]
 
 ## DOS Linear Amines 
 
