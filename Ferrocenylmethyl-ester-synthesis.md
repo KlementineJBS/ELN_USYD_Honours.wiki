@@ -4,7 +4,7 @@
 
 40:60 EtOAc:hexane 
 
-vanillin or iodine
+vanillin or iodine, UV
 
 ## Characterisation 
 
@@ -37,3 +37,5 @@ ESI LRMS _m/z_: 244.03 [M+H], 267.03 [M+Na]
 [KBS14-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/9)
 
 [KBS14-4](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/13)
+
+[KBS14-5](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/15)
