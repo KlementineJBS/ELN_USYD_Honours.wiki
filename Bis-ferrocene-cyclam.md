@@ -7,3 +7,5 @@
 [[Ferrocenylmethyl ester synthesis]]
 
 [[Ferrocenylmethanol synthesis]]
+
+[[Azidomethylferrocene synthesis]]
