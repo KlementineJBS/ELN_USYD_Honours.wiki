@@ -14,4 +14,4 @@
 
 [[Allylation route]]
 
-[[New thing]]
+[[Propargylation route]]
