@@ -1,8 +1,10 @@
-## Adamantane and ferrocene pendant groups
+## Cyclam with Adamantyl or Ferrocenyl Pendant Groups
 
 [[Bis-adamantane cylam]]
 
 [[Bis-ferrocene cyclam]]
+
+## Open Cyclam with Adamantyl or Ferrocenyl Pendant Groups 
 
 [[Bis-adamantane linear polyamine]]
 
@@ -13,5 +15,3 @@
 [[Acylation route]]
 
 [[Allylation route]]
-
-[[Propargylation route]]
