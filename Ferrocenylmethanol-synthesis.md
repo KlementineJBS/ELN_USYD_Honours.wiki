@@ -24,3 +24,5 @@ _Peaks at 4.11 (), 4.17 (t, 2H), 4.26 (d, 2H)_
 [KBS15-1](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/6)
 
 [KBS15-2](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/16)
+
+[KBS15-3](https://github.com/KlementineJBS/ELN_USYD_Honours/issues/20)
