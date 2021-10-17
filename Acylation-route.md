@@ -6,10 +6,10 @@
 
 *No work on this route has been performed since GitHub was adopted as an ELN.*
 
-Acylation 
+**Acylation** 
 
 ![Acylation ](https://user-images.githubusercontent.com/78768991/137649241-b239ed95-7e3b-43d6-8da8-d755ce71f6fe.jpg)
 
-Michaelis-Arbuzov reaction 
+**Michaelis-Arbuzov reaction** 
 
 ![Michaelis-Arbuzov reaction](https://user-images.githubusercontent.com/78768991/137649243-bb246a13-5aa3-40c3-9072-a8fd3af4686f.jpg)
